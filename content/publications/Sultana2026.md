@@ -20,18 +20,18 @@ author:
 - family: Bailey
   given: Ajay
 container_title: Nature Climate Change
-date: '2026-08-30'
+date: '2026-08-17'
 file:
 - desc: full text
   file: sultana_2026_heat_adaptation.pdf
 id: Sultana2026
 issued:
-  day: 30
+  day: 17
   month: 8
   year: 2026
 page: 1005-1008
 pub_type: article-journal
-pubdate: '2026-08-30'
+pubdate: '2026-08-17'
 publisher: Springer Science; Business Media LLC
 short_author:
 - family: Sultana
