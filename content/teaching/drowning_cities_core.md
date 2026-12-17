@@ -1,5 +1,5 @@
 ---
-title: "Climate and Society: Drowning Cities"
+title: "Drowning Cities"
 authors:
   - name: "Maggie Gilligan"
   - name: Betsey Robinson
